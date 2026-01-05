@@ -1,0 +1,47 @@
+name: vision_voice_assistant
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS/Android modern görünüm ikonları
+  cupertino_icons: ^1.0.8
+
+  # OpenAI Vision + Chat için HTTP
+  http: ^1.2.1
+
+  # Kamera & Galeri görüntü almak için
+  image_picker: ^1.0.7
+
+  # Kamera, mikrofon, galeri izinleri için
+  permission_handler: ^11.0.0
+  google_generative_ai: ^0.4.7
+  flutter_tts: ^4.2.3
+  speech_to_text: ^7.3.0
+  camera: ^0.11.3
+  file_picker: ^10.3.8
+  read_pdf_text: ^0.3.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  
+
+ 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+ # assets:
+  #  - assets
